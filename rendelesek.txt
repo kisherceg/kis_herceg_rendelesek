@@ -1,137 +1,169 @@
 
+
+<!-- ****************************** november 23. ***************************************** -->
+
+"NÉV: Asztalos Balásy Andrea
+• Az eltűnt idő nyomában KÉSŐBB – 91 lej"
+• Olive Kitterdge – 69 lej
+• Gátak – 61 lej
+• Istenen fügött szemünk – 76 lej
+"NÉV: Barabási Izabella
+• Karácsonyi mondókák 2 db – 27 lej"
+• Bing hapcizik – 27 lej
+• Téli böngésző – 54 lej
+"NÉV: Benedekfi Mónika
+• Ismersz engem? Háziállatok – 20 lej"
+• Ki kopog? Kukucs könyv – 35 lej
+• Mit hallok? Kukucs könyv – 31 lej
+• Aludj jól! Kukucs könyv NINCS – 0 lej
+• Hurrá itt a tél! Kukucs könyv – 31 lej
+• Merre vagy mama? Kukucs könyv – 31 lej
+"NÉV: Berei Beáta Imola
+• Az emberi elme tündöklése és bukása – 115 lej"
+• A női vágy ritmusa – 77 lej
+• Ismerd fel a munkagépek hangjait – 96 lej
+• Momo és Max Melyik sarkon lakik a pingvin? – 54 lej
+• Generációk harca a figyelemért – 76 lej
+• Pettson sátorozik – 61 lej
+• Lesz nemulass Findusz (van készleten olcsóbb!) – 91 lej
+"NÉV: Biró Emese Eszter
+• Lányos apa – 76 lej"
+"NÉV: Boga Szász Tímea Renáta
+• Három és fél gyilkosság – 92 lej"
+"NÉV: Borbély Edina
+• Egy szív karácsonyra – 151 lej"
+• Rumini kincsei – 53 lej
+"NÉV: Csiki Emőke
+• Threshing day – 99 lej"
+"NÉV: Csiszér Éva
+• Szerelem alakul valahol a Deákiban – 89 lej"
+• Inspiráló idézetek KÉSŐBB  – 23 lej
+"NÉV: Dangelo Edina
+• Vuk Pörgess és játssz – 64 lej"
+• Mágneskönyv Karácsony – 43 lej
+"NÉV: Dávid Csilla
+• Perzselő menedék From here to you – 20 lej"
+"NÉV: Demeter Csilla
+• Tevefutam – 46 lej"
+• Ültetés az első Bében – 54 lej
+• Mágikus állatok iskolája Úszik a suli – 62 lej
+"NÉV: Fleischer Ildikó
+• Megőrülök érted – 91 lej"
+• Böngészd a világ csodáit – 64 lej
+• Kerekítő Évkerék – 76 lej
+• Kérdések és válaszok? 2 db – 55 lej
+• A gyermeki elme  – 72 lej
+• Logopédiai társasjáték később  – 46 lej
+"NÉV: Győrfi Bernadett
+• A parázs ura – 34 lej"
+• Tövisek városa – 34 lej
+• Láng és árny – 62 lej
+"NÉV: Kádár Árpád
+• Powerless – 91 lej"
+"NÉV: Káli Annamária
+• Régi karácsony – 54 lej"
+"NÉV: Kelemen Filoména
+• Cicakölyök naplója KÉSŐBB  – 61 lej"
+• Ablakos könyvecske járművek – 69 lej
+"NÉV: Keresztesi Klaudia
+• Threshing day – 99 lej"
+"NÉV: Kovács Beáta
+• Pitypang és a hókutya – 46 lej"
+"NÉV: Kovács Tímea
+• Zseniális állatok – 137 lej"
+"NÉV: Kürti Andrea
+• A csendes lány – 69 lej"
+• A székely nemzet története – 182 lej
+• Istenünk karácsonyi álma – 51 lej
+• Karácsony a szeretet nagy csod. KÉSŐBB ANT. – 34 lej
+• Halk magyar szavak – 31 lej
+"NÉV: Lőrinczi Katalin
+• Időmese – 123 lej"
+• Hónapok meséi – 108 lej
+"NÉV: Major Zsófia
+• Maszat öltözik – 53 lej"
+• Pipp és Polli A barátságos csiga – 41 lej
+• Pipp és Polli A szuper roller – 61 lej
+"NÉV: Nádori Csilla Beáta
+• Mazsola – 69 lej"
+• Megint Mazsola – 69 lej
+• Mazsola és Tádé – 69 lej
+• Érzelmek meséi – 106 lej
+• Téli böngésző – 54 lej
+"NÉV: Nagy Legrádi Panna
+• Momo és Max Éjjel alszik a nap? – 54 lej"
+• Süti a kisegér igaz barátra kel – 59 lej
+• Torzonborz a rabló – 54 lej
+"NÉV: Pécsi Tímea Éva
+• Boribon karácsonya – 46 lej"
+"NÉV: Piron Nagy Szilvia
+• Karácsonyi mondókák – 27 lej"
+• Karácsonyi angyalok – 29 lej
+"NÉV: Posztuly Tünde
+• Mantyusok – 48 lej"
+"NÉV: Simó Andrea Ünige
+• A hatalom bástyái – 91 lej"
+"NÉV: Suba Réka
+• A grincs – 61 lej"
+• Erdők mezők népmeséi – 81 lej
+• Kerek élet fája – 81 lej
+• kukucs Mi mozog? – 35 lej
+"NÉV: Suba Tímea
+• A kis hableány – 92 lej"
+• Hófehérke és a hét törpe – 64 lej
+"NÉV: Szávuly Barbara
+• A tökéletes házasság – 92 lej"
+• A tökéletes válás – 89 lej
+"NÉV: Szopos Bernadett
+• Kukucs Hurrá itt a tél – 31 lej"
+• Igaz mese a karácsonyról – 43 lej
+• Pipp és Polli Hurrá havazik! – 41 lej
+• Hét nap Micimackóval – 91 lej
+• Disney Karácsonyi mesegyűjtemény – 75 lej
+• A rossz menyasszony – 64 lej
+• Sorsdöntő pillanat – 64 lej
+• Indul az álomvonat 2 db – 65 lej
+"NÉV: Török Magdolna
+• Rémes betegségek – 57 lej"
+• Teljes élet – 31 lej
+• Felejtés – 45 lej
+• Régi karácsony – 64 lej
+"NÉV: Trombitás Réka
+• Szimat naplója A csetepaté – 61 lej"
+• Szimat naplója Akiért a laszti gurul – 61 lej
+• Tragédia Burmában  – 91 lej
+"NÉV: Vajda László és Kinga
+• Gondolkodó Kisiskolásaok – 19 lej"
+• Felkészülten a suliba – 62 lej
+"NÉV: Vass Ilma
+• A csíkos pizsamás – 46 lej"
+• Anne és a zöld öröm – 76 lej
+• Woodwalkers Bajlós nyomok – 68 lej
+"NÉV: Zolnai Sarolta
+• Boribon és a kiskutya – 46 lej"
+
 <!-- ****************************** november 16. ***************************************** -->
 
-"NÉV: Bokor Dalma Tímea
-• Lesz nemulass Findusz – 65 lej"
-"NÉV: Csalóka Júlia
-• Utazás dínomdánomba – 42 lej"
-• Karácsonyi kitérő – 28 lej
-"NÉV: Csiszér Helga Armella
-• Lesz nemulass findusz – 65 lej"
-• Findusz elköltözik – 44 lej
 "NÉV: Dangelo Edina
 • Peppa malac 1000 matica – 38 lej"
-"NÉV: Dászkel Karácsonyi Andrea
-• Ismert meg a szörnyeidet – 37 lej"
-• Lesz nemulass Findusz – 65 lej
-• Elmúlás – 38 lej
-• Megérkezett – 38 lej
-"NÉV: Dávid Csilla
-• Karácsonyi kuckó – 70 lej"
 "NÉV: Engel Ilka
 • Egy bizonyos Piekielny úr – 39 lej"
 • Náluk keresd Jólánt – 39 lej
 • Mire való ez a gomb – 82 lej
 • A székely határőr gyalogezred története – 66 lej
-"NÉV: Erdélyi Tünde
-• Állatotthon – 25 lej"
-• Bűbájos balerina – 21 lej
-• Bori és a rejtélyes eset – 21 lej
-• Adventi mesekalendárium 2025 – 98 lej
-• Geronimo Stilton A csokoládé dombság – 36 lej
-• Karácsonyi kitérő – 28 lej
-"NÉV: Gáspár Tímea
-• Élet az erdőben – 19 lej"
-"NÉV: Gombos Réka
-• A megzavart élet – 44 lej"
-• Lesz nemulass Findusz – 65 lej
-• Utaz és a holdvilág – 55 lej
-• Kedvenc esti meséi Disney – 76 lej
-• Anyák – 50 lej
-"NÉV: Hajdu Emese
-• Őrületbe kergetsz – 52 lej"
-• NLP – 20 lej
-• Egy gonosz elme – 60 lej
-"NÉV: Iszlai Brigitta
-• Bárány Boldizsár – 38 lej"
-• Vackor Diafilm – 26 lej
-• Kipp kopp Diafilm – 26 lej
-"NÉV: Jakab Annamária
-• Kuncogó Körforgó – 39 lej"
-"NÉV: Kálmán Bernadett
-• A tovatűnő csillagok erdeje – 43 lej"
-• A kék pöttyök rejtélyi – 36 lej
-"NÉV: Keresztesi Klaudia
-• Megérkezett – 38 lej"
-• Varázslatos adventi foglalkoztató – 28 lej
-• Hová bújtál kis méhecske? – 28 lej
-• Várunk karácsony – 117 lej
 "NÉV: Kis Szőcs Karolina
 • Az eltűnt idő nyomában ANTIKV. KÉSŐBB – 45 lej"
-"NÉV: Kisgyörgy Kinga
-• Lesz nemulass Findusz – 65 lej"
-• Az élet egy kölcsönkapott könyv – 62 lej
-"NÉV: Kolozsvári Zolika
-• Mindennapi tennivalók Tolkie – 78 lej"
-"NÉV: Kovács Beáta
-• 365 mese Jégvarázs – 98 lej"
-• Lesz nemulass Findusz – 65 lej
-"NÉV: Kutasi Krisztina
-• Megérkezett – 38 lej"
-• Peppa malac 1000 matrica – 39 lej
-"NÉV: Lázár Anna
-• Bartoló, a markoló – 38 lej"
-"NÉV: Lőrinczi Katalin
-• Az 5 szeretetnyelv Gyerekre hangolva – 44 lej"
-"NÉV: Magyari Edina
-• Égő virágok – 71 lej"
-"NÉV: Magyari Emese
-• Blokkolj, ha tudsz – 70 lej"
-"NÉV: Marton Dalma
-• Tea Stilton Tea angyalai Budapesten – 55 lej"
-• A ti hibátok – 101 lej
 "NÉV: Marton Szabó Hermina
-• Megérkezett – 38 lej"
-• A baba első szavai – 38 lej
-• Pinokkió kalandjai – 38 lej
 • Mókás állatmesék ANTIK. KÉSŐBB – 20 lej
-• 100 magyar népmese – 93 lej
-"NÉV: Mike Melinda
-• Csábító szörnyeteg – 60 lej"
-• Hozzád tartozom – 65 lej
-"NÉV: Nagy Boglárka
-• Heléna titkai – 55 lej"
-• Orchideaház – 60 lej
-• Long island – 47 lej
-"NÉV: Nagy Emese
-• Időmese – 125 lej"
-"NÉV: Pál Zsuzsika
-• A hetedik ajtó – 48 lej"
-"NÉV: Papp Tímea
-• Tedd magad hasznossá – 65 lej"
 "NÉV: Pécsi Éva Tímea
 • Gyakorlom az olvasást  – 17 lej"
 • Matricás füzet Mi Micsoda? Foci – 24 lej
-"NÉV: Silye Kiss Krisztina
-• Elmentem az öcsémhez – 65 lej"
-"NÉV: Simon Tündi
-• Megmentelek – 54 lej"
-• Pretty rings broken – 68 lej
-"NÉV: Suba Réka
-• Kísérletezzünk otthon – 35 lej"
-• A kisegér,aki karácsonykor csodát tett – 116 lej
-"NÉV: Suba Tímea
-• Elmúlás – 38 lej"
-• Hogyan legyünk pofi kenyérsütők – 85 lej
-• Egyszerűen fermentálj – 200 lej
-• Vaiana 2. – 65 lej
-• Kerek élet fája – 58 lej
-"NÉV: Szabó Judit Emőke
-• A thai masszázs – 31 lej"
-• Lesz nemulass Findusz – 65 lej
-• Mesék télre – 65 lej
-• Findusz elköltözik – 44 lej
 "NÉV: Szabó Noémi Dalma
-• Az öt kívánság – 44 lej"
-• Akár a folyó – 50 lej
-• Az ördög prádát visel – 60 lej
-• A nagymama üzeni bocs – 62 lej
+• Az öt kívánság KÉSŐBB – 44 lej"
 "NÉV: Szántó Adrien
 • Kőzetek ásványok drágakövek KÉSŐBB – 79 lej"
-• Vulkán – 93 lej
-• Bogyó és Babóca Érzelmek – 109 lej
-• Pitypang és a karácsonyi csillag – 47 lej
-• Pettson Karácsonya – 65 lej
+• Vulkán KÉSŐBB – 93 lej
+• Pitypang és a karácsonyi csillag KÉSŐBB – 47 lej
 "NÉV: Szász Dalma Rózsa
 • Kosársuli – 45 lej"
 • Tud rólunk valaki a Deákiból – 60 lej
@@ -139,160 +171,30 @@
 "NÉV: Szász Eszter
 • Elmúlás – 38 lej"
 • Lilla és a Tündérbogyó – 44 lej
-"NÉV: Szatmári Beáta
-• Az 5 szeretetnyelv Gyerekre hangolva – 44 lej"
-"NÉV: Szerényi Henrietta
-• Helikopter – 49 lej"
-• Keress Találj mesélj A tanyán – 33 lej
-• Élet az erdőben – 19 lej
 "NÉV: Szopos Bernadett
 • Elítéltek – 85 lej"
-"NÉV: Tamási Ildikó Zsuzsánn 
-• Ez a nyár más lesz – 60 lej"
-"NÉV: Thiesz Mária
-• Tud rólunk valaki a Deákiből – 60 lej"
-• Jó kislányok kézikönyve – 55 lej
-"NÉV: Tokos Dóra
-• Fehérség – 31 lej"
-• A luzsin védelme – 47 lej
-"NÉV: Tündér Tünde
-• Az élet tudománya – 72 lej"
-• Érzelmek meséi – 109 lej
-• A lélek virágai – 108 lej
-• Bing bújócska – 39 lej
-"NÉV: Varga Andrea Edina
-• Keress Találj Mesélj Járművek a gazdaságban – 44 lej"
-• Keress Találj Mesélj Állatos nagy böngésző – 55 lej
-• Első keress találj mesélj Járművek – 49 lej
-• Bartoló, a markoló – 38 lej
-• Az égigérő paszuly – 65 lej
-• Micimackó Pagonybéli mesék – 124 lej
-"NÉV: Vass Ilma
-• Legendás állatok Dumbledore titkai – 54 lej"
-• A nagy kor – 47 lej
-• Akár a folyó – 50 lej
-• Advent – 38 lej
-"NÉV: Zolnai Sarolta
-• Pitypang és a húsvéti nyúl – 33 lej"
-• Megérkezett – 38 lej
-• Pörgess és játssz Dinoszaurusz – 65 lej
-• Bogyó és Babóca karácsonya – 54 lej
 
-
-"NÉV: Barabási Eszter
-• A gyilkos nem ALice – 78 lej"
 "NÉV: Benedekfi Mónika
 • Wild animals KÉSŐBB – 36 lej"
-"NÉV: Biró noémi
-• Még nem egészen halott – 66 lej"
-• Még mindig hiszek – 22 lej
-• What did you do? – 28 lej
-• A berlini árva – 49 lej
-"NÉV: Biró Réka
-• Karácsonyi nagy Bori könyv – 78 lej"
-• Rumini – 79 lej
-• Bori és a téli vakáció – 39 lej
-"NÉV: Jánosi Brigitta
-• Fejlődéslélektan – 155 lej"
-"NÉV: Kocsis Katalin
-• A köddé vált bálozó – 70 lej"
-• Két bolond százat csinál – 48 lej
-• A hold karácsonya – 62 lej
-• Pitypang és a karácsony – 48 lej
-"NÉV: Nagy Tímea
-• Az érzelmek feletti ember – 101 lej"
 "NÉV: Németh Ersébet
 • Hajónapló – 38 lej"
-"NÉV: Posztuly Tünde
-• Barkamesék karácsony – 62 lej"
-• Karácsony az Örökerdőben – 70 lej
-"NÉV: Szopos Bernadett
-• Ünnep karácsonyfalván – 70 lej"
-• A szárd szikla – 110 lej
-• A mi kis forgatásunk – 156 lej
-• Bori a tanyán – 19 lej
-• Bori sütni tanul – 19 lej
-• Sötétedik – 63 lej
-• Valami az emeleten – 101 lej
-• Az arab felesége – 117 lej
-• A Hold karácsonya – 63 lej
-• Ments meg Save me – 82 lej
-• Boldog karácsony Bing 4 db – 40 lej
-• Karácsonyi dalok 4 db – 86 lej
-• A viskó – 101 lej
-• Hógömbbe zárt szavak – 62 lej
-• K pop witch academy – 55 lej
-• Karácsony a Roxfordban – 78 lej
-• Nagy rekordok – 39 lej
-• Visszatérés a viskóba KÉSŐBB – 101 lej
-• Boldog karácsonyt, Bing! – 39 lej
-• Ünnepváró családi mesekönyv – 65 lej
-• Bartoló, a markoló – 54 lej
-• Böngéssz állatokat – 87 lej
-• Gyümölcsök 2 db – 16 lej
-• Vadállatok 2 db – 16 lej
-• Háziállatok – 16 lej
-• Első zongorás könyvem Karácsonyi dalok – 86 lej
-"NÉV: Tőkés Tünde
-• A viszkis – 77 lej"
 
 <!-- ****************************** november 9. ***************************************** -->
 
-• Bogyó és Babóca a mentőben – 45 lej"
-"NÉV: Dászkel Karácsonyi Andrea
-• Nyúl Péter Esti mesék – 117 lej"
-"NÉV: Demián Emőke Zsuzsanna
-• Énekesmadarak – 86 lej"
-"NÉV: Fodor Bartha Annamária
-• A kétbalkezes varázsló – 38 lej"
-• János vitéz – 34 lej
-• Erdélyi népmondák – 40 lej
-"NÉV: Gál Csilla
-• Egy ropi naplója 5 – 63 lej"
-• Egy ropi naplüja 6 – 70 lej
-"NÉV: György Beáta
-• A TE meséd 2 db – 78 lej"
 "NÉV: Kovács Beáta
 • Jim káprázatos karácsonya KÉSŐBB – 62 lej"
-"NÉV: Kovács Boglárka
-• Az ajtó (hétfő) – 86 lej"
-"NÉV: Lukács Boglárka
-• Egy nárcisztikus szeretője voltam – 116 lej"
-• Valódi bűnügyek – 86 lej
 "NÉV: Magyari Boglárka
 • Kukucska KÉSŐBB – 28 lej
 • Nézd csak szivacskönyv KÉSŐBB – 27 lej
-"NÉV: Marton Noémi Kamilla
-• Bölcsek köve Harry Potter – 67 lej"
-• Mágikus kincstár – 117 lej
-• A varázsló unikornis – 55 lej
 "NÉV: Mészáros Tünde
 • 100 magyar népmese KÉSŐBB – 94 lej"
 • A legszebb hercegnős mesék KÉSŐBB – 86 lej
 "NÉV: Simon Tündi
 • Kicsúzás ANTIKV. KÉSŐBB – 75 lej"
-• A gonosz tanítványa – 60 lej
-• A gonosz aszisztense – 51 lej
-• Nem olyan mint a filmeken – 71 lej
-• Mr téves szám – 65 lej
 "NÉV: Suba Tímea
 • 100 áll. 100 kal. Tudósok és lángelmék KÉSŐBB – 24 lej
 "NÉV: Székely Kata 
 • Behavazva KÉSŐBB – 75 lej"
-"NÉV: Thiesz Mária
-• A szökevény herceg – 47 lej"
-• Veszélyben a vadlovak – 47 lej
-• Rumini és a hét penge – 86 lej
-• Éjszaka az állatkertben – 78 lej
-• A lidércerdő mélyén – 78 lej
-• A kisegér aki karácsonykor csodát tett – 117 lej
-• Majd ha fagy – 109 lej
-• Felpörögve – 93 lej
-• Love Gelato Firenzei nyár – 38 lej
-• Saving 6 – 140 lej
-• Redeeming 6 – 156 lej
-• Hópehely – 63 lej
-• Hercule Poirot karácsonya – 70 lej
 "NÉV: Varga Ágnes
 • Cicus főzni tanul KÉSŐBB – 42 lej
 
@@ -301,87 +203,15 @@
 
 "NÉV: Bereczki Boglárka
 • Boszi seprűnyélen KÉSŐBB – 42 lej"
-"NÉV: Berei Beáta Imola
-• Üveghattyú NINCS – 0 lej"
-"NÉV: Fülöp Ozsváth Csilla
-• Több mint ellenségek – 84 lej"
-• Esküdt ellenségek – 77 lej
-"NÉV: Gáspár Tímea
-• Zootropolis – 65 lej
-• Veszélyes állatok – 28 lej"
 "NÉV: Józsa Dalma Lara
 • A prágai temető KÉSŐBB – 84 lej"
 • Üvegtrón – 106 lej
 • Éjkorona – 98 lej
-"NÉV: Kacsó Beáta
-• Szülinapi kincsvadászat Nyúl Péter – 70 lej"
-"NÉV: Sófalvi Tímea
-• NÉgy évszak a Százholdas pagonyban – 98 lej"
-• Adventi kalendárium piros KÉSŐBB – 156 lej
-• Érzelmek meséi – 98 lej
-
-"NÉV: Ábrán Csilla
-• Az élet olyan, mint a szél – 41 lej"
-"NÉV: Szekeres Ildikó
-• Hazugok KÉSŐBB JELENIK MEG – 0 lej"
-• Elítéltek – 101 lej
 
 <!-- ****************************** október 26. ***************************************** -->
 
 "NÉV: Dósa Ibolya
 • Pinokkió kalandjai – 50 lej"
-"NÉV: Marton Norbert Endre
-• Adventi kalendárium PIROS KÉSŐBB – 155 lej"
 "NÉV: Török Buzdug Sándor
 • Bridgerton 1. A herceg és én – 55 lej"
-"NÉV: Veress Tüni
-• Mi fán terem a kémia? KÉSŐBB ANTIKV. 2 DB – 0 lej"
-
-
-<!-- ****************************** október 12. ***************************************** -->
-
-"NÉV: Bakó Jánosi Annamária
-• Szakadékból a fényre ANTIKV. KÉSŐBB – 136 lej"
-"NÉV: Demeter Csilla
-• Mister Morrison mágikus állatlexikona KÉSŐBB – 138 lej"
-"NÉV: Enyedi Annamária
-• Presser – 55 lej"
-"NÉV: Balogh Réka
-• Póniszív panzió KÉSŐBB – 42 lej
-"NÉV: Biró Mária
-• Az ember tragédiája – 60 lej"
-"NÉV: Kis Virág
-• Murdoku – 90 lej"
-"NÉV: Székely Kincső
-• Fájdallam KÉSŐBB – 35 lej"
-
-<!-- ****************************** K É S Ő B B ***************************************** -->
-
-"NÉV: Albert Blanka
-• Pipp és Polli A karácsonyfa KÉSŐBB – 38 lej
-"NÉV: Ambrus Melánia
-• A szavak ablakok KÉSŐBB – 69 lej"
-"NÉV: Iszlai Brigitta
-• A ügyetlen bohóc KÉSŐBB – 35 lej"
-"NÉV: Szántó Adrien
-• Vuk diafilm KÉSŐBB – 25 lej"
-"NÉV: Nikolics Iza
-• Mérgező szülők ZÖLD ANTIKV. KÉSŐBB – 0 lej"
-"NÉV: Demeter Csilla
-• Állati hősök KÉSŐBB – 29 lej"
-"NÉV: Nuszer Tímea
-• Kaszás KÉSŐBB – 37 lej
-"NÉV: Kacsó Beáta
-• Berci óvodába megy KÉSŐBB – 17 lej
-"NÉV: Lovász Detti
-• A cinnamon bun könyvesbolt KÉSŐBB – 83 lej
-"NÉV: Mészáros Tünde
-• Akkor is szeretnél? KÉSŐBB – 48 lej
-• Elég nagy vagyok már? KÉSŐBB – 48 lej
-"NÉV: Bot Henrietta
-• Szia Micimackó KÉSŐBB – 42 lej
-"NÉV: Bács Blanka
-• The wilder angol KÉSŐBB – 0 lej"
-"NÉV: Szatmári Beáta
-• Anti KÉSŐBB – 31 lej"
 
