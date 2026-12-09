@@ -1,4 +1,125 @@
 
+"NÉV: Bakó Jánosi Annamária
+• Kérdések gyerekeknek KÉSŐBB – 109 lej"
+"NÉV: Balogh Noémi
+• Nyitottan a világra – 68 lej"
+"NÉV: Bodó Jácinta
+• Fragile sanctuary – 83 lej"
+"NÉV: Bodoni Katalin
+• Bízz magadban – 36 lej"
+• Fejben dől el – 36 lej
+"NÉV: Bokor Dalma Tímea
+• Thomas a gőzmozdony 5 perces – 38 lej"
+"NÉV: Cornea Tímea
+• Rumini – 63 lej"
+• Vuk – 35 lej
+"NÉV: Csiszér Éva
+• Megbékélés – 49 lej"
+"NÉV: Demeter Csilla
+• Mágikus állatok iskolája – 61 lej"
+"NÉV: Erdélyi Tünde
+• My december darling – 62 lej"
+• Bűnösök vére – 59 lej
+"NÉV: Gál Csilla
+• Egy ropi naplója – 65 lej"
+"NÉV: Gönczi Olga Delenke
+• Párizs hó alatt KÉSŐBB – 37 lej"
+• A christmas tree farm – 97 lej
+"NÉV: Győrfi Bernadett
+• Threshing day – 130 lej"
+"NÉV: Jakab Annamária
+• Montessori Formák – 23 lej"
+"NÉV: Józsa Dalma Lara
+• Threshing day – 129 lej"
+• Tündérvirágok – 82 lej
+• Tündérvirágok 2. – 82 lej
+• Üvöltő szelek – 82 lej
+"NÉV: Káli Annamária
+• Gyógypuszi kék – 83 lej"
+• Csengettyűk KÉSŐBB – 83 lej
+"NÉV: Kocsis Katalin
+• Kuflik a hóban – 38 lej"
+• Kockacukor lovassuli – 38 lej
+• Rejtélyes gödrök – 43 lej
+"NÉV: Lázár Anna
+• Csillaglány KÉSŐBB – 22 lej"
+"NÉV: Magyari Csilla
+• Dumbledore – 53 lej"
+• Luna Lovegood – 53 lej
+"NÉV: Makkai Dorottya
+• A számok nem hazudnak – 84 lej"
+"NÉV: Marton Alíz Eszter
+• Felhőkert – 96 lej"
+"NÉV: Márton Gréta Tamara
+• A remete – 92 lej"
+• Pugacsov az óriás – 92 lej
+• Az én hibám – 100 lej
+• A kávé édes bosszú – 84 lej
+• Pitypang és a karácsony NINCS – 0 lej
+• Pitypang és a mézeskalács KÉSŐBB – 46 lej
+"NÉV: Mészáros Tünde
+• Érzelmek meséi KÉSŐBB – 107 lej"
+"NÉV: Nagy Tímea
+• Murdoku – 89 lej"
+"NÉV: Papp Tímea
+• A lány hét névvel – 64 lej"
+• Papírsárkányok – 64 lej
+• Vadakat mesélek – 43 lej
+"NÉV: Piron Nagy Szilvia 
+• Csillaglány KÉSŐBB  – 22 lej"
+"NÉV: Siklódi Katalin
+• Percy Jackson és a görög Istenek – 48 lej"
+• Anne családja körében – 46 lej
+• Anne otthonra talál – 44 lej
+• Futball akadémia Fontos döntés – 52 lej
+• Váratlan utazás NINCS – 49 lej
+• Váratlan utazás 2. – 25 lej
+"NÉV: Siklódi Katalin
+• Mazsola – 46 lej"
+• Megint Mazsola – 46 lej
+• Mazsola és Tádé – 46 lej
+• 99 magyar népmese – 43 lej
+"NÉV: Silye Kiss Krisztina
+• Vilkó Afrikában – 66 lej"
+• Jég – 77 lej
+• Agymenők – 66 lej
+• Székely népmese – 26 lej
+• Állati hiradó – 26 lej
+"NÉV: Suba Tímea
+• Utazás a koponyán belül – 53 lej"
+• Disney Mesegyűjtemény Micimackó – 74 lej
+"NÉV: Szántó Adrienn
+• Hajnali láz – 77 lej"
+• Nővé dermedve – 92 lej
+"NÉV: Szopos Bernadett
+• Dermesztő vágy – 103 lej"
+• Ünnep karácsonyfalván 2 db – 70 lej
+• Pipp és Polli Hol az alvókám? – 42 lej
+• Visszatérés a viskóba – 100 lej
+• Karácsonyi dalok NINCS – 86 lej
+• Women down – 73 lej
+• Időmese – 122 lej
+• Az Északi sark titkai – 122 lej
+• Cser karácsony – 62 lej
+• Karácsonyi bakancslista – 59 lej
+• Bori az állatkertben – 20 lej
+• Bori focizik – 20 lej
+• Berci várja a karácsonyt – 20 lej
+• Berci az építkezésen – 20 lej
+• Berci azt mondja állj – 20 lej
+• Berci és a tűzoltók NINCS – 20 lej
+• Berci és a rendőrök NINCS – 20 lej
+• 365 intelligenciafejlesztő játék gyerekeknek – 123 lej
+"NÉV: Tőkés Zsóka
+• Ragadozók háza – 90 lej"
+"NÉV: Vass Ilma
+• Víz alatt – 107 lej"
+• A tenisz királya – 95 lej
+• A harcos – 95 lej
+"NÉV: Zolnai Sarolta
+• A brémai muzsikusok diafilm – 26 lej"
+• A hét napjainak meséje diafilm – 26 lej
+• Boribon a bajnok diafilm – 26 lej
 
 <!-- ****************************** november 23. ***************************************** -->
 
