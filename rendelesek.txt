@@ -2,11 +2,7 @@
 <!-- ****************************** december 7. ***************************************** -->
 
 "NÉV: Albert Blanka
-• Nyuszi álmos – 42 lej"
-• Borz zenekara – 42 lej
-• Kata és a sárga hattyú – 31 lej
-• Vendel – 31 lej
-• Holdbogár – 31 lej
+• Borz zenekara KÉSŐBB – 42 lej
 "NÉV: Bakó Jánosi Annamária
 • Szörmeresztő vidámpark – 51 lej"
 • Búzavirág – 85 lej
@@ -25,9 +21,11 @@
 "NÉV: Bustya Izabella
 • A köddé vált bálozó – 70 lej"
 • Az osztály vesztese – 62 lej
-• Görögyösúti iskola Leszel a párom? – 70 lej
+• Görögyösúti iskola Leszel a párom? – 55 lej
 • Ha tényleg tudni akarod – 59 lej
 • A villámkirály lánya – 44 lej
+"NÉV: Moga Csilla
+• Madarak – 100 lej"
 "NÉV: Csíki Judit
 • Beretva és tőr – 37 lej"
 • Bitó és borostyán – 46 lej
@@ -66,7 +64,7 @@
 "NÉV: Gombos Réka
 • Disney karácsonyi mesegyűjtemény – 75 lej"
 "NÉV: Győrfi Bernadett
-• A gyilkos nem Alice – 77 lej"
+• A gyilkos nem Alice KÉSŐBB – 77 lej"
 "NÉV: György Beáta
 • Pitypang és a mézeskalács – 46 lej"
 • Melegszívű nevelés – 66 lej
@@ -96,7 +94,7 @@
 • A diótörő – 108 lej
 "NÉV: Szabadi Izabella
 • Charlie és a csokigyár – 66 lej"
-• Busz a ködben – 61 lej
+• Busz a ködben KÉSŐBB – 61 lej
 "NÉV: Szabó Judit
 • Boribon focizik – 46 lej"
 • Boribon és Annipanni – 46 lej
